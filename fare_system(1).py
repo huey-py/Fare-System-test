@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: (write your full names here)
+# Authors: Huey Gascon, Chaspher Noro
 # Section: Potasssium
 
 from abc import ABC, abstractmethod
