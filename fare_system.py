@@ -1,6 +1,6 @@
 # CS3 Pair Assessment: Fare System
 # Authors: (write your full names here)
-# Section: (write your section here)
+# Section: Potasssium
 
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
